@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amigo Oculto de Natal - Familia</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="snowflakes" aria-hidden="true"></div>
+
+    <div class="container">
+        <!-- Banner da Foto da Familia -->
+        <div class="family-photo-banner">
+            <img src="familia.jpg" alt="Foto da Familia" class="family-photo">
+            <div class="photo-overlay">
+                <h1 class="photo-title">
+                    <span class="title-icon">&#127873;</span>
+                    Amigo Oculto de Natal
+                    <span class="title-icon">&#127876;</span>
+                </h1>
+            </div>
+        </div>
+
+        <header class="header">
+            <div class="header-content">
+                <p class="subtitle" id="userName">Carregando...</p>
+            </div>
+        </header>
+
+        <div class="info-banner" id="infoBanner">
+            <p>&#10728; Escolha um presente para cada pessoa da familia! Quando voce selecionar, ninguem mais podera escolher o mesmo item.</p>
+        </div>
+
+        <main class="main-content" id="mainContent">
+            <!-- Os cards de presentes serao inseridos aqui -->
+        </main>
+
+        <div class="my-selections" id="mySelections">
+            <h2>&#127877; Seus Presentes Escolhidos</h2>
+            <div class="selections-list" id="selectionsList">
+                <p class="no-selections">Voce ainda nao escolheu nenhum presente.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&#127876; Feliz Natal! Feito com &#10084; para a familia &#127876;</p>
+    </footer>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+
+    <!-- Configuracao do Firebase -->
+    <script src="firebase-config.js"></script>
+
+    <!-- App principal -->
+    <script src="app.js"></script>
+</body>
+</html>
