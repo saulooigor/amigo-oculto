@@ -9,9 +9,9 @@ const USERS = {
 // ===== LISTA DE PRESENTES POR PESSOA =====
 const GIFTS_DATABASE = {
     'Saulo': [
-        { id: 's1', icon: '\u{1FA73}', name: 'Bermuda para academia', description: 'Bermuda para academia, futebol e outros esportes' },
+        { id: 's1', icon: '\u{1FA73}', name: 'Bermuda para academia G/44', description: 'Bermuda para academia, futebol e outros esportes - tamanho G ou 44' },
         { id: 's2', icon: '\u{1F45F}', name: 'Cuecas box', description: 'Cuecas box confortaveis' },
-        { id: 's3', icon: '\u{1F455}', name: 'Camisas para esportes', description: 'Camisas para praticas de esportes e academia' }
+        { id: 's3', icon: '\u{1F455}', name: 'Camisas para esportes GG', description: 'Camisas para praticas de esportes e academia - tamanho GG' }
     ],
     'Sabrina': [
         { id: 'sb1', icon: '\u{1F33A}', name: 'Vaso de buganville', description: 'Vaso de buganville branca ou rosa - Emporio das Plantas de Betim' },
@@ -24,9 +24,10 @@ const GIFTS_DATABASE = {
         { id: 'r3', icon: '\u{1F3D6}', name: 'Blusa UV para praia M', description: 'Blusa UV manga comprida tamanho M para ser usada em praia' }
     ],
     'Izabela': [
-        { id: 'i1', icon: '\u{1F48E}', name: 'Berloque da Vivara', description: 'Berloque da Vivara' },
-        { id: 'i2', icon: '\u{1F45A}', name: 'Legging para academia', description: 'Legging para academia' },
-        { id: 'i3', icon: '\u{1F9E6}', name: 'Kit meias', description: 'Kit meias' }
+        { id: 'i1', icon: '\u{1F3CB}', name: 'Conjunto academia P', description: 'Conjunto academia tamanho P (com o topper de alca fina)' },
+        { id: 'i2', icon: '\u{1F456}', name: 'Calca jeans skiny 36', description: 'Calca jeans skiny lisa escura tamanho 36 (na feira do eldorado tem baratinha)' },
+        { id: 'i3', icon: '\u{1F33F}', name: 'Planta jiboia', description: 'Uma planta jiboia' },
+        { id: 'i4', icon: '\u{1F48D}', name: 'Acessorios prata da Taci', description: 'Acessorios prata da Taci' }
     ]
 };
 
